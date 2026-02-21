@@ -1,0 +1,14 @@
+C:\Users\lab_services_student\source\repos\StudentRegistration\bin\Debug\net10.0\StudentRegistration.exe
+C:\Users\lab_services_student\source\repos\StudentRegistration\bin\Debug\net10.0\StudentRegistration.deps.json
+C:\Users\lab_services_student\source\repos\StudentRegistration\bin\Debug\net10.0\StudentRegistration.runtimeconfig.json
+C:\Users\lab_services_student\source\repos\StudentRegistration\bin\Debug\net10.0\StudentRegistration.dll
+C:\Users\lab_services_student\source\repos\StudentRegistration\bin\Debug\net10.0\StudentRegistration.pdb
+C:\Users\lab_services_student\source\repos\StudentRegistration\obj\Debug\net10.0\StudentRegistration.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lab_services_student\source\repos\StudentRegistration\obj\Debug\net10.0\StudentRegistration.AssemblyInfoInputs.cache
+C:\Users\lab_services_student\source\repos\StudentRegistration\obj\Debug\net10.0\StudentRegistration.AssemblyInfo.cs
+C:\Users\lab_services_student\source\repos\StudentRegistration\obj\Debug\net10.0\StudentRegistration.csproj.CoreCompileInputs.cache
+C:\Users\lab_services_student\source\repos\StudentRegistration\obj\Debug\net10.0\StudentRegistration.dll
+C:\Users\lab_services_student\source\repos\StudentRegistration\obj\Debug\net10.0\refint\StudentRegistration.dll
+C:\Users\lab_services_student\source\repos\StudentRegistration\obj\Debug\net10.0\StudentRegistration.pdb
+C:\Users\lab_services_student\source\repos\StudentRegistration\obj\Debug\net10.0\StudentRegistration.genruntimeconfig.cache
+C:\Users\lab_services_student\source\repos\StudentRegistration\obj\Debug\net10.0\ref\StudentRegistration.dll
